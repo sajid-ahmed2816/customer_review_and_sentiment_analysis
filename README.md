@@ -157,8 +157,8 @@ Supported predictions:
 ### 1. Clone the Repository
 
 ```bash
-git clone https://github.com/SoftCr8ors/Customer-Review-Sentiment-Analysis-Using-NLP.git
-cd <your-folder-name>
+git clone https://github.com/sajid-ahmed2816/customer_review_and_sentiment_analysis
+cd task8
 ```
 
 ### 2. Install Dependencies
